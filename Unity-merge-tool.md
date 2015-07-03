@@ -1,7 +1,7 @@
 Folgendes im Projektordner/.git/config (im texteditor öffnen) unten einfügen (Pfad zu Unity5 nachschauen und anpassen):
 
 `[merge]`  
-`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tool = unityyamlmerge`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`tool = unityyamlmerge`  
   
 `[mergetool "unityyamlmerge"]`  
 `&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;trustExitCode = false`  
